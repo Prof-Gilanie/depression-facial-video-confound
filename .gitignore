@@ -1,0 +1,14 @@
+# never commit data or outputs
+data/
+work/
+*.mp4
+*.mov
+*.avi
+*.jpg
+*.png
+*.csv
+*.xlsx
+*.pt
+*.pth
+__pycache__/
+*.log
